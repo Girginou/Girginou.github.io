@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silvia Wahba</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        accent: '#1d4ed8', // Clean academic blue
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensure crisp typography and smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1f2937;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Offset anchor links for sticky header */
+        section[id] {
+            scroll-margin-top: 5rem;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand / Name -->
+                <a href="#about" class="text-lg font-semibold tracking-tight text-gray-900 hover:text-blue-700 transition-colors">
+                    Silvia Wahba
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-gray-600">
+                    <a href="#about" class="hover:text-gray-900 transition-colors py-2">About</a>
+                    <a href="#experience" class="hover:text-gray-900 transition-colors py-2">Experience</a>
+                    <a href="#projects" class="hover:text-gray-900 transition-colors py-2">Projects</a>
+                    <a href="#skills" class="hover:text-gray-900 transition-colors py-2">Skills</a>
+                    <a href="#education" class="hover:text-gray-900 transition-colors py-2">Education</a>
+                    <a href="#interests" class="hover:text-gray-900 transition-colors py-2">Interests</a>
+                    <a href="#contact" class="hover:text-gray-900 transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-100 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">About</a>
+            <a href="#experience" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Experience</a>
+            <a href="#projects" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Projects</a>
+            <a href="#skills" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Skills</a>
+            <a href="#education" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Education</a>
+            <a href="#interests" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Interests</a>
+            <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16">
+
+        <!-- Hero / About Section -->
+        <section id="about" class="flex flex-col sm:flex-row items-center sm:items-start gap-8 pb-12 border-b border-gray-200">
+            <!-- Profile Photo -->
+            <div class="shrink-0">
+                <img 
+                    src="photo.jpg" 
+                    alt="Silvia Wahba" 
+                    onerror="this.onerror=null; this.src='https://placehold.co/240x240/f3f4f6/374151?text=Silvia+Wahba';"
+                    class="w-40 h-40 sm:w-44 sm:h-44 rounded-full object-cover object-top border border-gray-200 shadow-sm"
+                >
+            </div>
+
+            <!-- Bio & Overview -->
+            <div class="text-center sm:text-left space-y-4">
+                <div>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">Silvia Wahba</h1>
+                    <p class="mt-1 text-lg text-gray-600 font-normal">
+                        Bachelor of Science in Exercise Science; Minor in Business Administration
+                    </p>
+                    <p class="text-sm text-gray-500 mt-0.5">
+                        University of Massachusetts Lowell &middot; Expected May 2027 &middot; North Oxford, MA
+                    </p>
+                </div>
+
+                <p class="text-gray-700 leading-relaxed max-w-2xl">
+                    Undergraduate student at the University of Massachusetts Lowell pursuing a Bachelor of Science in Exercise Science with a Minor in Business Administration (GPA: 3.623, Dean's List). Bilingual in English and Arabic, with hands-on clinical and healthcare experience as a Physical Therapy Aide, Licensed Pharmacy Technician, and in Skilled Nursing Facility documentation review, alongside student government and community leadership.
+                </p>
+
+                <!-- Quick Links -->
+                <div class="pt-1 flex flex-wrap justify-center sm:justify-start gap-3">
+                    <a href="mailto:Silvia_wahba@student.uml.edu" class="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-gray-50 border border-gray-300 rounded-lg hover:bg-gray-100 transition-colors">
+                        Email
+                    </a>
+                    <a href="#contact" class="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-gray-50 border border-gray-300 rounded-lg hover:bg-gray-100 transition-colors">
+                        LinkedIn &amp; Contact
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="space-y-8 pb-12 border-b border-gray-200">
+            <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Experience</h2>
+
+            <div class="space-y-8">
+                <!-- Role 1 -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">Physical Therapy Aide</h3>
+                        <span class="text-sm font-medium text-gray-500">2025 &ndash; Current</span>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600">HDPT &middot; Burlington, MA</p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-gray-700 text-sm sm:text-base leading-relaxed pt-1">
+                        <li>Assisted physical therapists with patient rehabilitation exercises and treatment plans.</li>
+                        <li>Prepared treatment areas and sanitized equipment between patient sessions.</li>
+                        <li>Guided patients through therapeutic exercises while ensuring safety and comfort.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">Pharmacy Technician</h3>
+                        <span class="text-sm font-medium text-gray-500">2024 &ndash; Current</span>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600">CVS &middot; Charlton, MA</p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-gray-700 text-sm sm:text-base leading-relaxed pt-1">
+                        <li>Performed data entry for patient profiles, billing information and prescription orders into the pharmacy software system.</li>
+                        <li>Managed the filing of prescriptions and prepared medications for dispensing by counting, pouring, labeling, and verifying doses.</li>
+                        <li>Administered immunizations and vaccines to patients.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">Customer Experienced Coordinator</h3>
+                        <span class="text-sm font-medium text-gray-500">2021 &ndash; 2025</span>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600">TJX &middot; Auburn, MA</p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-gray-700 text-sm sm:text-base leading-relaxed pt-1">
+                        <li>Assisted customers with product selection, ordering, returns, and refunds. Identified opportunities to improve the customer experience process.</li>
+                        <li>Managed time effectively to ensure tasks were completed on schedule and deadlines were met.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 4 -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">Skilled Nursing Facility</h3>
+                        <span class="text-sm font-medium text-gray-500">2021 &ndash; 2025</span>
+                    </div>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-gray-700 text-sm sm:text-base leading-relaxed pt-1">
+                        <li>Reviewed physical and occupational therapy documentation to assess patient progress and functional status.</li>
+                        <li>Gained experience interpreting PT/OT terminology, abbreviations, assistance levels, and treatment documentation.</li>
+                        <li>Reviewed patient performance in areas such as gait, transfers, mobility, and activities of daily living (ADLs).</li>
+                        <li>Assisted in identifying changes in functional performance and rehabilitation progress based on therapy documentation.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 5 -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">Restaurant Manager</h3>
+                        <span class="text-sm font-medium text-gray-500">2021 &ndash; 2024</span>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600">Georges Pizza &middot; Worcester, MA</p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-gray-700 text-sm sm:text-base leading-relaxed pt-1">
+                        <li>Leading a team of staff members, including hiring, training, and coaching employees, demonstrates my leadership skills and ability to work collaboratively with a team.</li>
+                        <li>Managed a high-volume workload prioritizing tasks and working effectively under pressure.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects / Leadership & Volunteer Initiatives Section -->
+        <section id="projects" class="space-y-6 pb-12 border-b border-gray-200">
+            <div>
+                <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Projects &amp; Leadership</h2>
+                <p class="text-sm text-gray-500 mt-1">Campus governance, student organizations, and community volunteer initiatives.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Leadership Item 1 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <div class="flex justify-between items-start gap-2">
+                        <h3 class="font-semibold text-gray-900">Health &amp; Wellness Chair</h3>
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 shrink-0">2026</span>
+                    </div>
+                    <p class="text-sm text-gray-600">Student Government Association</p>
+                </div>
+
+                <!-- Leadership Item 2 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <div class="flex justify-between items-start gap-2">
+                        <h3 class="font-semibold text-gray-900">President</h3>
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 shrink-0">2024 &ndash; Current</span>
+                    </div>
+                    <p class="text-sm text-gray-600">COHST Youth Club</p>
+                </div>
+
+                <!-- Leadership Item 3 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <div class="flex justify-between items-start gap-2">
+                        <h3 class="font-semibold text-gray-900">Vice Chair of Finance</h3>
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 shrink-0">2025</span>
+                    </div>
+                    <p class="text-sm text-gray-600">Student Government Association</p>
+                </div>
+
+                <!-- Leadership Item 4 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <div class="flex justify-between items-start gap-2">
+                        <h3 class="font-semibold text-gray-900">Treasurer</h3>
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 shrink-0">2025</span>
+                    </div>
+                    <p class="text-sm text-gray-600">Orthodox Christian Student Association</p>
+                </div>
+
+                <!-- Leadership Item 5 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <div class="flex justify-between items-start gap-2">
+                        <h3 class="font-semibold text-gray-900">Secretary</h3>
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 shrink-0">2024</span>
+                    </div>
+                    <p class="text-sm text-gray-600">Student Government Association</p>
+                </div>
+
+                <!-- Volunteer Item 1 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                    <h3 class="font-semibold text-gray-900">Community Volunteer</h3>
+                    <p class="text-sm text-gray-600">St. Mary and Pope Kyrillos Spiritual Vineyard annual summer camp</p>
+                </div>
+
+                <!-- Volunteer Item 2 -->
+                <div class="p-5 rounded-xl border border-gray-200 bg-white space-y-1.5 md:col-span-2">
+                    <h3 class="font-semibold text-gray-900">Event Volunteer</h3>
+                    <p class="text-sm text-gray-600">Lowell Folk for Saint George Antiochian Orthodox Church</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Certifications Section -->
+        <section id="skills" class="space-y-8 pb-12 border-b border-gray-200">
+            <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Skills &amp; Certifications</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Core Skills & Languages -->
+                <div class="space-y-4">
+                    <h3 class="text-base font-semibold text-gray-900 uppercase tracking-wider text-xs">Core Skills &amp; Software</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Patient Care &amp; Support</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Vaccine Administration</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Electronic Medical Records (EMR)</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Medical Terminology</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Team Leadership</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Time Management</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Microsoft Word</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Microsoft Excel</span>
+                        <span class="px-3 py-1.5 text-sm bg-gray-100 text-gray-800 rounded-lg">Adobe Photoshop</span>
+                    </div>
+
+                    <div class="pt-3">
+                        <h3 class="text-base font-semibold text-gray-900 uppercase tracking-wider text-xs mb-2">Languages</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 text-sm bg-blue-50 text-blue-900 border border-blue-100 rounded-lg">English (Bilingual)</span>
+                            <span class="px-3 py-1.5 text-sm bg-blue-50 text-blue-900 border border-blue-100 rounded-lg">Arabic (Bilingual)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Licenses & Certifications -->
+                <div class="space-y-3">
+                    <h3 class="text-base font-semibold text-gray-900 uppercase tracking-wider text-xs">Licenses &amp; Certifications</h3>
+                    <ul class="list-disc list-outside ml-5 space-y-2 text-sm text-gray-700 leading-relaxed">
+                        <li>Basic Life Support (BLS) Certification &ndash; American Red Cross</li>
+                        <li>Pharmacy Technician License &ndash; Commonwealth of Massachusetts Department of Public Health</li>
+                        <li>Pharmacy-Based Immunization Administration by Pharmacy Technicians Certification</li>
+                        <li>OSHA Bloodborne Pathogens Certification</li>
+                        <li>CITI Conflict of Interest Certification</li>
+                        <li>CITI Information Privacy &amp; Security for Health Sciences Certification</li>
+                        <li>GCP &ndash; Social and Behavioral Research Best Practices Certification</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="space-y-6 pb-12 border-b border-gray-200">
+            <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Education</h2>
+
+            <div class="p-6 rounded-xl border border-gray-200 bg-gray-50/50 space-y-2">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                    <h3 class="text-lg font-semibold text-gray-900">University of Massachusetts Lowell</h3>
+                    <span class="text-sm font-medium text-gray-500">Expected May 2027</span>
+                </div>
+                <p class="text-sm text-gray-600">Lowell, MA</p>
+                <p class="text-base font-medium text-gray-800 pt-1">
+                    Bachelor of Science in Exercise Science; Minor in Business Administration
+                </p>
+                <div class="flex flex-wrap gap-x-6 gap-y-1 pt-2 text-sm text-gray-700">
+                    <span><strong class="font-medium text-gray-900">GPA:</strong> 3.623</span>
+                    <span><strong class="font-medium text-gray-900">Honors:</strong> Dean's List</span>
+                    <span><strong class="font-medium text-gray-900">Languages:</strong> Bilingual (English and Arabic)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests" class="space-y-4 pb-12 border-b border-gray-200">
+            <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Interests</h2>
+            <p class="text-sm text-gray-500 italic">
+                Interests and hobbies will be updated soon.
+            </p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="space-y-6">
+            <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Contact</h2>
+            <p class="text-gray-700 text-sm sm:text-base">
+                Feel free to reach out via email or connect with me on LinkedIn.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <!-- Email Card -->
+                <div class="flex-1 p-4 rounded-xl border border-gray-200 flex items-center justify-between gap-4">
+                    <div>
+                        <p class="text-xs font-medium uppercase tracking-wider text-gray-500">Email</p>
+                        <a href="mailto:Silvia_wahba@student.uml.edu" class="text-sm sm:text-base font-medium text-gray-900 hover:text-blue-700 transition-colors break-all">
+                            Silvia_wahba@student.uml.edu
+                        </a>
+                    </div>
+                    <button 
+                        type="button" 
+                        onclick="copyEmail('Silvia_wahba@student.uml.edu')" 
+                        class="px-3 py-1.5 text-xs font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors shrink-0"
+                    >
+                        Copy
+                    </button>
+                </div>
+
+                <!-- Location & LinkedIn Card -->
+                <div class="flex-1 p-4 rounded-xl border border-gray-200 flex items-center justify-between gap-4">
+                    <div>
+                        <p class="text-xs font-medium uppercase tracking-wider text-gray-500">Location &amp; Profile</p>
+                        <p class="text-sm sm:text-base font-medium text-gray-900">North Oxford, MA &middot; LinkedIn</p>
+                    </div>
+                    <a 
+                        href="https://www.linkedin.com/search/results/all/?keywords=Silvia%20Wahba" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="px-3 py-1.5 text-xs font-medium text-blue-700 bg-blue-50 hover:bg-blue-100 rounded-lg transition-colors shrink-0"
+                    >
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <!-- Toast Notification for Copy Action -->
+            <div id="copy-toast" class="hidden fixed bottom-5 right-5 bg-gray-900 text-white text-sm px-4 py-2.5 rounded-lg shadow-lg transition-opacity">
+                Email copied to clipboard!
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-gray-200 mt-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500 gap-2">
+            <p>&copy; <span id="year"></span> Silvia Wahba</p>
+            <p>North Oxford, MA</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile navigation toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Copy email helper using execCommand for iframe compatibility
+        function copyEmail(emailText) {
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast();
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showToast() {
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
